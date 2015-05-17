@@ -1,5 +1,7 @@
-![openssl](img/openssl.png "openssl")  
-Welcome to the study_of_OpenSSL wiki!  
+#Welcome to the study_of_OpenSSL wiki!
+
+![openssl](wiki/img/openssl.png)
+
 とまぁ、のんびりありきたりなOpenSSL勉強リポジトリを作ってみた。
 
 #リンク集
