@@ -15,11 +15,11 @@ SSLは公開鍵証明書による通信相手の認証（一般的にはサー�
 
 * 鍵：暗号化や復号を行う際に用いる秘密のデータ（ビット列）。
 
-*　攻撃：鍵を知らない第三者が暗号文を解読することを攻撃という。
+* 攻撃：鍵を知らない第三者が暗号文を解読することを攻撃という。
 
 ####共通鍵暗号方式
 
-*　共通鍵暗号方式とは
+* 共通鍵暗号方式とは
 
 共通鍵暗号化方式とは、暗号化する際の「鍵」と復号化する際の「鍵」が同一の暗号化方式です。
 
@@ -31,7 +31,7 @@ SSLは公開鍵証明書による通信相手の認証（一般的にはサー�
 
 略図
 
-``![Common-key-cryptosystem](wiki/img/Common-key-cryptosystem.png)``  
+![Common-key-cryptosystem](wiki/img/Common-key-cryptosystem.png)  
 
 ####公開鍵暗号方式
 
@@ -47,7 +47,7 @@ SSLは公開鍵証明書による通信相手の認証（一般的にはサー�
 
 略図
 
-``![Public-key-cryptosystem](wiki/img/Public-key-cryptosystem.png)``  
+![Public-key-cryptosystem](wiki/img/Public-key-cryptosystem.png)
 
 
 
