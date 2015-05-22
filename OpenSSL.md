@@ -1,7 +1,7 @@
 #Welcome to OpenSSL
 
 
-![openssl](wiki/img/openssl.png)
+![openssl](img/openssl.png)
 
 ####そもそもSSLってなんなの？
 SSLとはSecure Socket Layerの略で、インターネット上で情報を暗号化して送受信できる仕組みです。個人情報やクレジット情報など大切なデータを安全にやりとりするためのものです。
@@ -34,7 +34,7 @@ SSLは公開鍵証明書による通信相手の認証（一般的にはサー�
 
 略図
 
-![Common-key-cryptosystem](wiki/img/Common-key-cryptosystem.png)  
+![Common-key-cryptosystem](img/Common-key-cryptosystem.png)  
 
 ####公開鍵暗号方式
 
@@ -50,7 +50,7 @@ SSLは公開鍵証明書による通信相手の認証（一般的にはサー�
 
 略図
 
-![Public-key-cryptosystem](wiki/img/Public-key-cryptosystem.png)
+![Public-key-cryptosystem](img/Public-key-cryptosystem.png)
 
 
 
