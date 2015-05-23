@@ -14,6 +14,8 @@
 * ``.md``ファイルを追加すれば勝手にHomeにリンクが付く。
 * 故にファイル名はアルファベットに
 * 画像はimgフォルダに入れて  
+``![screen_shot01](img/screen_shot01.png)``  
+のように。ただしこのHome.mdだけは  
 ``![screen_shot01](wiki/img/screen_shot01.png)``  
 のように
 * 言うまでもなくUTF-8 BOM付きに統一
